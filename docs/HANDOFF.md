@@ -170,7 +170,7 @@ git push origin main
 - **GeoSim 每周精選專欄 (`/geosim/weekly-featured/`)**：
   - 共 **16 期**（第 1～15 期 + 龍貓特別企劃）+ **360 處**純點地圖庫。
   - **正式版 (Published / Latest)**：`issue-14`（咖啡店巡航特輯）
-  - **預覽版 (Staging)**：`issue-15`（皮卡丘 / 寶可夢巡航特輯，commit `bc44755`）
+  - **預覽版 (Staging)**：`issue-15`（貓巡航特輯，`geosim-data` index 17，2026-12-03 已替換原皮卡丘草案）
   - 已上線頂部歷期切換器、底部往期導覽卡片與 App `?embed=true` 導覽解鎖（commit `4a0e5a7`）。
 - **互動教學精靈 (`/wizard/`)**：
   - 已部署至 `https://kairosvector.pages.dev/wizard/`（20 步語音 MP3 + 單一 DOM + 紅框圖片像素硬鎖定 + GeoSim 宣傳三件套）。
